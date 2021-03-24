@@ -21,5 +21,5 @@ pierwszą wartością jaką zapisujesz jest numer wersji (chodzi o wersję klasy
 pierwsza wartość przy zapisie będzie pierwszą wartością przy wczytaniu - dlatego kolejność jest ważna i musi tak zostać zachowana
 ta wersja pozwoli twojemu kodowi wczytującemu dowiedzieć się z którą wersją klasy obiektu ma do czynienia
 jeśli zapisałeś twoją zbroję na dysku, potem dodałeś nowy atrybut, to ta zapisana wersja nie będzie miała twojego nowego atrybutu
-i dzięki wersji twój dobrze napisany kod wczytujący powinien pominąć wczytywanie twojego nowego pola i od razu wczytywać tylko stare atrybuty
+i dzięki numerze wersji twój dobrze napisany kod wczytujący powinien pominąć wczytywanie twojego nowego pola i od razu wczytywać tylko stare atrybuty
 w przeciwnym razie próbowałbyś wczytać stary atrybut do nowego pola - to mogłoby skutkować błędem lub wczytaniem obiektu z innymi wartościami niż się go zapisało```
