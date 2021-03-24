@@ -9,7 +9,8 @@
 * jak stworzyć propozycję zmiany na github (PR)
 
 
-- serializacja
+serializacja
+
 Masz jakiegoś moba albo item i przy savie musi być zapisany - a więc trzeba mu nadać kompaktową postać 'strumienia bajtów'
 innymi słowy zapisać w formie binarnej
 przy zapisie będzie uruchamiana metoda Serialize a przy wczycie Deserialize
